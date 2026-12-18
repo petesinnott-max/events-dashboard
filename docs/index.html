@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Federal Events Calendar</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --surface-1: #ffffff;
+    --plane: #f9f9f9;
+    --text-primary: #191919;
+    --text-secondary: #666666;
+    --border: rgba(11,11,11,0.10);
+    --hairline: #e7e7e7;
+    --accent: #257de0;
+    --accent-weak: #cce3fd;
+    --hhs: #00b894;
+    --hhs-ink: #00705a;
+    --chip-bg: #ffffff;
+    --card-bg: #ffffff;
+    --shadow: 0 1px 2px rgba(11,11,11,0.05), 0 2px 8px rgba(11,11,11,0.04);
+    --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --s5:#ee7fac; --s6:#008a17;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) {
+      --surface-1:#191919; --plane:#0b0b0b; --text-primary:#efefef;
+      --text-secondary:#9c9c9c; --border:rgba(255,255,255,0.10); --hairline:#303030;
+      --accent:#338ced; --accent-weak:#1b3a5c; --hhs:#00a888; --hhs-ink:#7fe0cf;
+      --chip-bg:#232323; --card-bg:#1f1f1f;
+      --shadow:0 1px 2px rgba(0,0,0,0.3), 0 2px 8px rgba(0,0,0,0.25);
+      --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#0aac23;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--plane); color: var(--text-primary);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5; -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 32px 24px 64px; }
+
+  header.page { margin-bottom: 8px; }
+  h1 { font-size: 26px; margin: 0 0 2px; letter-spacing: -0.01em; }
+  .sub { color: var(--text-secondary); font-size: 14px; margin: 0; }
+  .updated { color: var(--text-secondary); font-size: 12px; margin-top: 2px; }
+
+  /* Stats strip */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+           gap: 12px; margin: 24px 0 8px; }
+  .tile { background: var(--card-bg); border: 1px solid var(--border);
+          border-radius: 12px; padding: 14px 16px; box-shadow: var(--shadow); }
+  .tile .label { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .tile .value { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; }
+  .tile.hero .value { color: var(--accent); }
+
+  .bars { background: var(--card-bg); border: 1px solid var(--border);
+          border-radius: 12px; padding: 14px 16px; box-shadow: var(--shadow);
+          grid-column: 1 / -1; }
+  .bars .label { font-size: 12px; color: var(--text-secondary); margin-bottom: 10px; }
+  .barrow { display: grid; grid-template-columns: 110px 1fr auto; align-items: center;
+            gap: 10px; margin: 6px 0; font-size: 13px; }
+  .barrow .name { color: var(--text-secondary); white-space: nowrap;
+                  overflow: hidden; text-overflow: ellipsis; }
+  .bartrack { background: var(--hairline); border-radius: 5px; height: 12px; overflow: hidden; }
+  .barfill { height: 100%; border-radius: 4px; }
+  .barval { font-variant-numeric: tabular-nums; color: var(--text-primary); min-width: 24px; text-align: right; }
+
+  /* Controls */
+  .controls { position: sticky; top: 0; z-index: 5; background: var(--plane);
+              padding: 14px 0 10px; margin: 18px 0 4px; border-bottom: 1px solid var(--hairline); }
+  .searchrow { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+  input[type="search"], select {
+    font: inherit; font-size: 14px; color: var(--text-primary);
+    background: var(--surface-1); border: 1px solid var(--border);
+    border-radius: 9px; padding: 8px 12px; }
+  input[type="search"] { flex: 1 1 220px; min-width: 180px; }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip { font: inherit; font-size: 13px; cursor: pointer; user-select: none;
+          background: var(--chip-bg); color: var(--text-secondary);
+          border: 1px solid var(--border); border-radius: 999px; padding: 6px 13px;
+          display: inline-flex; align-items: center; gap: 7px; transition: all .12s; }
+  .chip .dot { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+  .chip[aria-pressed="true"] { color: #fff; border-color: transparent; }
+  .chip.hhs[aria-pressed="true"] { background: var(--hhs); }
+  .chip[data-src][aria-pressed="true"] { background: var(--accent); }
+  .chip:hover { border-color: var(--accent); }
+
+  .countline { color: var(--text-secondary); font-size: 13px; margin: 14px 2px 10px; }
+
+  /* Card grid */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px,1fr)); gap: 16px; }
+  .card { background: var(--card-bg); border: 1px solid var(--border);
+          border-radius: 14px; padding: 18px; box-shadow: var(--shadow);
+          display: flex; flex-direction: column; gap: 9px; transition: transform .12s, box-shadow .12s; }
+  .card:hover { transform: translateY(-2px);
+                box-shadow: 0 4px 14px rgba(11,11,11,0.10), 0 2px 6px rgba(11,11,11,0.06); }
+  .card .date { font-size: 12px; font-weight: 600; color: var(--accent);
+                text-transform: uppercase; letter-spacing: .03em; }
+  .card .ttl { font-size: 16px; font-weight: 600; line-height: 1.3; margin: 0; }
+  .card .ttl a { color: inherit; text-decoration: none; }
+  .card .ttl a:hover { text-decoration: underline; }
+  .card .meta { font-size: 13px; color: var(--text-secondary);
+                display: flex; flex-direction: column; gap: 3px; margin-top: auto; }
+  .card .meta .row { display: flex; gap: 6px; align-items: baseline; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
+  .tag { font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 999px;
+         display: inline-flex; align-items: center; gap: 5px; }
+  .tag.src { background: var(--accent-weak); color: var(--accent); }
+  .tag.hhs { background: color-mix(in srgb, var(--hhs) 20%, transparent); color: var(--hhs-ink); }
+  .card .reg { font-size: 13px; }
+  .card .reg a { color: var(--accent); text-decoration: none; font-weight: 500; }
+  .card .reg a:hover { text-decoration: underline; }
+  .warn { color: var(--text-secondary); font-size: 12px; font-style: italic; }
+
+  .empty { text-align: center; color: var(--text-secondary); padding: 48px 0; }
+  footer { margin-top: 40px; color: var(--text-secondary); font-size: 12px;
+           border-top: 1px solid var(--hairline); padding-top: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="page">
+    <h1>Federal Events Calendar</h1>
+    <p class="sub">Upcoming federal-industry events, refreshed daily.</p>
+    <p class="updated" id="updated"></p>
+  </header>
+
+  <section class="stats" id="stats" aria-label="Summary"></section>
+
+  <div class="controls">
+    <div class="searchrow">
+      <input type="search" id="q" placeholder="Search events, locations…" aria-label="Search events">
+      <select id="month" aria-label="Filter by month"><option value="">All months</option></select>
+      <button class="chip hhs" id="hhsToggle" data-hhs aria-pressed="false">
+        <span class="dot" style="background:var(--hhs)"></span>HHS / health only</button>
+    </div>
+    <div class="chips" id="srcChips" aria-label="Filter by source"></div>
+  </div>
+
+  <p class="countline" id="count"></p>
+  <section class="grid" id="grid"></section>
+  <p class="empty" id="empty" hidden>No events match these filters.</p>
+
+  <footer>
+    Static dashboard regenerated each scrape run · reads <code>events.json</code> ·
+    times are Eastern. Verify exact times via each event's details link.
+  </footer>
+</div>
+
+<script>
+const SRC_COLORS = ['var(--s1)','var(--s2)','var(--s3)','var(--s4)','var(--s5)','var(--s6)'];
+const state = { q:'', month:'', hhs:false, sources:new Set() };
+let ALL = [], SOURCES = [];
+
+const fmtMonth = iso => new Date(iso).toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'});
+const monthKey = iso => iso ? iso.slice(0,7) : '';
+
+function fmtDate(iso, timeKnown) {
+  if (!iso) return 'Date TBD';
+  const d = new Date(iso);
+  const opts = {weekday:'short', month:'short', day:'numeric'};
+  let s = d.toLocaleDateString('en-US', opts);
+  if (timeKnown) {
+    s += ' · ' + d.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}) + ' ET';
+  }
+  return s;
+}
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+fetch('events.json').then(r=>r.json()).then(data=>{
+  ALL = data.events || [];
+  if (data.generated_at) {
+    document.getElementById('updated').textContent =
+      'Last updated ' + new Date(data.generated_at).toLocaleString('en-US',
+        {dateStyle:'medium', timeStyle:'short'});
+  }
+  SOURCES = [...new Set(ALL.map(e=>e.source).filter(Boolean))].sort();
+  buildSourceChips();
+  buildMonths();
+  wire();
+  render();
+}).catch(e=>{
+  document.getElementById('grid').innerHTML =
+    '<p class="empty">Could not load events.json.</p>';
+});
+
+function buildSourceChips(){
+  const box = document.getElementById('srcChips');
+  box.innerHTML = SOURCES.map((s,i)=>
+    `<button class="chip" data-src="${esc(s)}" aria-pressed="false">
+       <span class="dot" style="background:${SRC_COLORS[i%SRC_COLORS.length]}"></span>${esc(s)}</button>`
+  ).join('');
+  box.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+    const s=c.dataset.src, on=c.getAttribute('aria-pressed')==='true';
+    c.setAttribute('aria-pressed', String(!on));
+    if(on) state.sources.delete(s); else state.sources.add(s);
+    render();
+  }));
+}
+
+function buildMonths(){
+  const sel = document.getElementById('month');
+  const months = [...new Set(ALL.map(e=>monthKey(e.start)).filter(Boolean))].sort();
+  months.forEach(m=>{
+    const o=document.createElement('option');
+    o.value=m; o.textContent=fmtMonth(m+'-01');
+    sel.appendChild(o);
+  });
+}
+
+function wire(){
+  document.getElementById('q').addEventListener('input',e=>{state.q=e.target.value.toLowerCase();render();});
+  document.getElementById('month').addEventListener('change',e=>{state.month=e.target.value;render();});
+  const h=document.getElementById('hhsToggle');
+  h.addEventListener('click',()=>{state.hhs=!state.hhs;h.setAttribute('aria-pressed',String(state.hhs));render();});
+}
+
+function match(e){
+  if(state.hhs && !e.is_hhs) return false;
+  if(state.month && monthKey(e.start)!==state.month) return false;
+  if(state.sources.size && !state.sources.has(e.source)) return false;
+  if(state.q){
+    const hay=(e.title+' '+e.location+' '+e.source).toLowerCase();
+    if(!hay.includes(state.q)) return false;
+  }
+  return true;
+}
+
+function render(){
+  const list = ALL.filter(match);
+  renderStats(list);
+  renderCount(list.length);
+  renderGrid(list);
+}
+
+function renderStats(list){
+  const total = list.length;
+  const hhs = list.filter(e=>e.is_hhs).length;
+  const bySrc = {};
+  list.forEach(e=>{ if(e.source) bySrc[e.source]=(bySrc[e.source]||0)+1; });
+  const maxN = Math.max(1, ...Object.values(bySrc));
+  const srcColor = s => SRC_COLORS[SOURCES.indexOf(s)%SRC_COLORS.length];
+
+  let bars = Object.keys(bySrc).sort((a,b)=>bySrc[b]-bySrc[a]).map(s=>
+    `<div class="barrow">
+       <span class="name" title="${esc(s)}">${esc(s)}</span>
+       <span class="bartrack"><span class="barfill" style="width:${bySrc[s]/maxN*100}%;background:${srcColor(s)}"></span></span>
+       <span class="barval">${bySrc[s]}</span>
+     </div>`).join('') || '<div class="barrow"><span class="name">No events</span></div>';
+
+  document.getElementById('stats').innerHTML =
+    `<div class="tile hero"><div class="label">Events shown</div><div class="value">${total}</div></div>
+     <div class="tile"><div class="label">HHS / health</div><div class="value">${hhs}</div></div>
+     <div class="tile"><div class="label">Sources</div><div class="value">${Object.keys(bySrc).length}</div></div>
+     <div class="bars"><div class="label">Events by source</div>${bars}</div>`;
+}
+
+function renderCount(n){
+  document.getElementById('count').textContent =
+    n === ALL.length ? `${n} event${n===1?'':'s'}` : `${n} of ${ALL.length} events`;
+}
+
+function renderGrid(list){
+  const grid = document.getElementById('grid');
+  const empty = document.getElementById('empty');
+  empty.hidden = list.length>0;
+  grid.innerHTML = list.map(e=>{
+    const titleHtml = e.url
+      ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>`
+      : esc(e.title);
+    const tags = [
+      e.source ? `<span class="tag src">${esc(e.source)}</span>` : '',
+      e.is_hhs ? `<span class="tag hhs">HHS / health</span>` : ''
+    ].join('');
+    const loc = e.location ? `<div class="row">📍 ${esc(e.location)}</div>` : '';
+    const timeWarn = (e.start && !e.time_known)
+      ? `<div class="warn">⚠ Time not confirmed — check details</div>` : '';
+    const reg = e.url
+      ? `<div class="reg"><a href="${esc(e.url)}" target="_blank" rel="noopener">Register / details →</a></div>` : '';
+    return `<article class="card">
+      <div class="date">${esc(fmtDate(e.start, e.time_known))}</div>
+      <h3 class="ttl">${titleHtml}</h3>
+      <div class="tags">${tags}</div>
+      ${timeWarn}
+      <div class="meta">${loc}</div>
+      ${reg}
+    </article>`;
+  }).join('');
+}
+</script>
+</body>
+</html>

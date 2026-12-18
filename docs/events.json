@@ -1,0 +1,346 @@
+{
+  "generated_at": "2026-12-18T18:23:11.950011+00:00",
+  "count": 34,
+  "events": [
+    {
+      "title": "ACT-IAC Gives Back: Wreaths Across America 2026",
+      "start": "2026-12-19T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "In-Person Event",
+      "url": "https://www.actiac.org/act-iac-event/act-iac-gives-back-wreaths-across-america-2026",
+      "source": "ACT-IAC",
+      "is_hhs": false
+    },
+    {
+      "title": "HIMSS NCA Honors Those Who Served – Wreaths Across America",
+      "start": "2026-12-19T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/himss-nca-honors-those-who-served-wreaths-across-america/",
+      "source": "OrangeSlices",
+      "is_hhs": false
+    },
+    {
+      "title": "After the Award: Contract Management for GovCon",
+      "start": "2027-01-07T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/where-contract-value-leaks-after-the-award/",
+      "source": "OrangeSlices",
+      "is_hhs": false
+    },
+    {
+      "title": "Where Contract Value Leaks After the Award",
+      "start": "2027-01-07T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/where-contract-value-leaks-after-the-award-2/",
+      "source": "OrangeSlices",
+      "is_hhs": false
+    },
+    {
+      "title": "Small Business Breakfast Program ft. DCSA",
+      "start": "2027-01-13T08:30:00-05:00",
+      "end": "2027-01-13T10:00:00-05:00",
+      "time_known": true,
+      "location": "Horizon Industries | 8229 Boone Blvd, First Floor Conference Room, Vienna, VA 22182",
+      "url": "https://dc.afceachapters.org/events/save-the-date-small-business-breakfast",
+      "source": "AFCEA-DC",
+      "is_hhs": false
+    },
+    {
+      "title": "Analysis and Trends on DHS Expiring FY27 Contracts",
+      "start": "2027-01-13T10:00:00-05:00",
+      "end": "2027-01-13T13:00:00-05:00",
+      "time_known": true,
+      "location": "",
+      "url": "https://www.eventbrite.com/e/analysis-and-trends-on-dhs-expiring-fy27-contracts-tickets-2005283351485?aff=oddtdtcreator&keep_tld=true",
+      "source": "ShelleysEvents",
+      "is_hhs": false
+    },
+    {
+      "title": "Global Quantum Working Group",
+      "start": "2027-01-13T15:30:00-05:00",
+      "end": "2027-01-13T16:00:00-05:00",
+      "time_known": true,
+      "location": "To Be Announced",
+      "url": "https://atarc.org/event/global-quantum-working-group/2027-01-13/",
+      "source": "ATARC",
+      "is_hhs": false
+    },
+    {
+      "title": "2027 Fellows Winter Gathering",
+      "start": "2027-01-14T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://www.actiac.org/act-iac-event/2027-fellows-winter-gathering",
+      "source": "ACT-IAC",
+      "is_hhs": false
+    },
+    {
+      "title": "HHS Acquisition Transformation Briefing & HHS FY27 Expiring Contracts",
+      "start": "2027-01-15T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/hhs-acquisition-transformation-briefing-hhs-fy27-expiring-contracts/",
+      "source": "OrangeSlices",
+      "is_hhs": true
+    },
+    {
+      "title": "ACT-IAC Winter Membership Meeting",
+      "start": "2027-01-19T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://www.actiac.org/act-iac-event/act-iac-winter-membership-meeting-0",
+      "source": "ACT-IAC",
+      "is_hhs": false
+    },
+    {
+      "title": "AFCEA Small Business Procurement Series",
+      "start": "2027-01-20T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/afcea-small-business-procurement-series/",
+      "source": "OrangeSlices",
+      "is_hhs": false
+    },
+    {
+      "title": "ACT-IAC Service Delivery & Experience COI January 2027",
+      "start": "2027-01-21T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "Virtual Event",
+      "url": "https://www.actiac.org/act-iac-event/act-iac-service-delivery-experience-coi-january-2027",
+      "source": "ACT-IAC",
+      "is_hhs": false
+    },
+    {
+      "title": "The Health Data Utility: DC’s Model for Citywide Health Data",
+      "start": "2027-01-21T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/the-health-data-utility-dcs-model-for-citywide-health-data/",
+      "source": "OrangeSlices",
+      "is_hhs": true
+    },
+    {
+      "title": "HHS Industry Power Hour- HRSA Focused Forum",
+      "start": "2027-01-22T12:00:00-05:00",
+      "end": "2027-01-22T13:30:00-05:00",
+      "time_known": true,
+      "location": "",
+      "url": "https://www.eventbrite.com/e/2005294152792?aff=oddtdtcreator",
+      "source": "ShelleysEvents",
+      "is_hhs": true
+    },
+    {
+      "title": "Federal Innovation Council (FIC) Innovation Meet Up",
+      "start": "2027-01-25T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "Arlington, VA",
+      "url": "https://www.actiac.org/act-iac-event/federal-innovation-council-fic-innovation-meet",
+      "source": "ACT-IAC",
+      "is_hhs": false
+    },
+    {
+      "title": "2027 Health IT Summit",
+      "start": "2027-01-25T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/2027-health-it-summit/",
+      "source": "OrangeSlices",
+      "is_hhs": true
+    },
+    {
+      "title": "AFCEA Bethesda 2027 Health IT Summit",
+      "start": "2027-01-25T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "Onsite",
+      "url": "",
+      "source": "GovEvents",
+      "is_hhs": true
+    },
+    {
+      "title": "2027 Intelligence Forum",
+      "start": "2027-01-26T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/2027-intelligence-forum-2/",
+      "source": "OrangeSlices",
+      "is_hhs": false
+    },
+    {
+      "title": "DHS In-Person Happy Hour",
+      "start": "2027-01-26T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/dhs-in-person-happy-hour/",
+      "source": "OrangeSlices",
+      "is_hhs": false
+    },
+    {
+      "title": "Closing the Verification Gap: Modernizing Operations for Streamlined Benefit Decisions",
+      "start": "2027-01-28T14:00:00-05:00",
+      "end": "2027-01-28T15:00:00-05:00",
+      "time_known": true,
+      "location": "Virtual / Online",
+      "url": "",
+      "source": "GovEvents",
+      "is_hhs": true
+    },
+    {
+      "title": "Weaving the Tapestry Forum: Evolving Roles of GSA",
+      "start": "2027-01-29T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "Reston, VA",
+      "url": "https://www.actiac.org/act-iac-event/weaving-tapestry-forum-evolving-roles-gsa",
+      "source": "ACT-IAC",
+      "is_hhs": false
+    },
+    {
+      "title": "ACT-IAC Weaving the Tapestry Forum: Evolving Roles of GSA and OMB",
+      "start": "2027-01-29T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/act-iac-weaving-the-tapestry-forum-evolving-roles-of-gsa-and-omb/",
+      "source": "OrangeSlices",
+      "is_hhs": false
+    },
+    {
+      "title": "HHS Acquisition Transformation Briefing & HHS FY27 Expiring Contracts",
+      "start": "2027-01-29T10:00:00-05:00",
+      "end": "2027-01-29T13:00:00-05:00",
+      "time_known": true,
+      "location": "",
+      "url": "https://www.eventbrite.com/e/2005284316371?aff=oddtdtcreator",
+      "source": "ShelleysEvents",
+      "is_hhs": true
+    },
+    {
+      "title": "The AI Front Door: Zoom Virtual Agent for Healthcare",
+      "start": "2027-02-10T13:00:00-05:00",
+      "end": "2027-02-10T14:00:00-05:00",
+      "time_known": true,
+      "location": "Virtual / Online",
+      "url": "",
+      "source": "GovEvents",
+      "is_hhs": true
+    },
+    {
+      "title": "Global Quantum Working Group",
+      "start": "2027-02-10T15:30:00-05:00",
+      "end": "2027-02-10T16:00:00-05:00",
+      "time_known": true,
+      "location": "To Be Announced",
+      "url": "https://atarc.org/event/global-quantum-working-group/2027-02-10/",
+      "source": "ATARC",
+      "is_hhs": false
+    },
+    {
+      "title": "Geospatial Data Forum 2027",
+      "start": "2027-02-24T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "Reston, VA",
+      "url": "https://www.actiac.org/act-iac-event/geospatial-data-forum-2027",
+      "source": "ACT-IAC",
+      "is_hhs": false
+    },
+    {
+      "title": "Monthly Luncheon",
+      "start": "2027-02-25T11:00:00-05:00",
+      "end": "2027-02-25T14:00:00-05:00",
+      "time_known": true,
+      "location": "Army Navy Country Club | 1700 Army Navy Drive Arlington, VA 22202",
+      "url": "https://dc.afceachapters.org/events/monthly-luncheon-0227",
+      "source": "AFCEA-DC",
+      "is_hhs": false
+    },
+    {
+      "title": "Voyagers Talk 2027",
+      "start": "2027-03-04T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://www.actiac.org/act-iac-event/voyagers-talk-2027",
+      "source": "ACT-IAC",
+      "is_hhs": false
+    },
+    {
+      "title": "AFCEA Bethesda Health IT VIP Reception",
+      "start": "2027-03-04T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "Save the Date",
+      "url": "",
+      "source": "GovEvents",
+      "is_hhs": true
+    },
+    {
+      "title": "Global Quantum Working Group",
+      "start": "2027-03-10T15:30:00-05:00",
+      "end": "2027-03-10T16:00:00-05:00",
+      "time_known": true,
+      "location": "To Be Announced",
+      "url": "https://atarc.org/event/global-quantum-working-group/2027-03-10/",
+      "source": "ATARC",
+      "is_hhs": false
+    },
+    {
+      "title": "GSA ITVMO Annual Summit 2027",
+      "start": "2027-03-17T00:00:00-04:00",
+      "end": null,
+      "time_known": false,
+      "location": "Reston, VA",
+      "url": "https://www.actiac.org/act-iac-event/gsa-itvmo-annual-summit-2027",
+      "source": "ACT-IAC",
+      "is_hhs": false
+    },
+    {
+      "title": "HIMSS27 Global Health Conference & Exhibition",
+      "start": "2027-04-05T00:00:00-04:00",
+      "end": null,
+      "time_known": false,
+      "location": "Save the Date",
+      "url": "",
+      "source": "GovEvents",
+      "is_hhs": true
+    },
+    {
+      "title": "Global Quantum Working Group",
+      "start": "2027-04-07T15:30:00-04:00",
+      "end": "2027-04-07T16:00:00-04:00",
+      "time_known": true,
+      "location": "To Be Announced",
+      "url": "https://atarc.org/event/global-quantum-working-group/2027-04-07/",
+      "source": "ATARC",
+      "is_hhs": false
+    },
+    {
+      "title": "Monthly Luncheon",
+      "start": "2027-04-22T11:00:00-04:00",
+      "end": "2027-04-22T14:00:00-04:00",
+      "time_known": true,
+      "location": "Army Navy Country Club | 1700 Army Navy Drive Arlington, VA 22202",
+      "url": "https://dc.afceachapters.org/events/monthly-luncheon-0427",
+      "source": "AFCEA-DC",
+      "is_hhs": false
+    }
+  ]
+}
