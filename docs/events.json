@@ -1,27 +1,7 @@
 {
-  "generated_at": "2026-12-19T15:43:23.996450+00:00",
+  "generated_at": "2026-12-20T15:58:06.662910+00:00",
   "count": 34,
   "events": [
-    {
-      "title": "ACT-IAC Gives Back: Wreaths Across America 2026",
-      "start": "2026-12-19T00:00:00-05:00",
-      "end": null,
-      "time_known": false,
-      "location": "In-Person Event",
-      "url": "https://www.actiac.org/act-iac-event/act-iac-gives-back-wreaths-across-america-2026",
-      "source": "ACT-IAC",
-      "is_hhs": false
-    },
-    {
-      "title": "HIMSS NCA Honors Those Who Served – Wreaths Across America",
-      "start": "2026-12-19T00:00:00-05:00",
-      "end": null,
-      "time_known": false,
-      "location": "",
-      "url": "https://orangeslices.ai/events/himss-nca-honors-those-who-served-wreaths-across-america/",
-      "source": "OrangeSlices",
-      "is_hhs": false
-    },
     {
       "title": "After the Award: Contract Management for GovCon",
       "start": "2027-01-07T00:00:00-05:00",
@@ -223,6 +203,16 @@
       "is_hhs": false
     },
     {
+      "title": "Follow the Yellow Brick Road to the Emerald City: GovCon Edition",
+      "start": "2027-01-29T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/follow-the-yellow-brick-road-to-the-emerald-city-govcon-edition/",
+      "source": "OrangeSlices",
+      "is_hhs": false
+    },
+    {
       "title": "HHS Acquisition Transformation Briefing & HHS FY27 Expiring Contracts",
       "start": "2027-01-29T10:00:00-05:00",
       "end": "2027-01-29T13:00:00-05:00",
@@ -260,6 +250,16 @@
       "location": "Reston, VA",
       "url": "https://www.actiac.org/act-iac-event/geospatial-data-forum-2027",
       "source": "ACT-IAC",
+      "is_hhs": false
+    },
+    {
+      "title": "2027 LEAPS Preview Event",
+      "start": "2027-02-24T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/2027-leaps-preview-event/",
+      "source": "OrangeSlices",
       "is_hhs": false
     },
     {
