@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T15:58:06.662910+00:00",
-  "count": 34,
+  "generated_at": "2026-12-21T20:05:48.283978+00:00",
+  "count": 33,
   "events": [
     {
       "title": "After the Award: Contract Management for GovCon",
@@ -61,16 +61,6 @@
       "url": "https://www.actiac.org/act-iac-event/2027-fellows-winter-gathering",
       "source": "ACT-IAC",
       "is_hhs": false
-    },
-    {
-      "title": "HHS Acquisition Transformation Briefing & HHS FY27 Expiring Contracts",
-      "start": "2027-01-15T00:00:00-05:00",
-      "end": null,
-      "time_known": false,
-      "location": "",
-      "url": "https://orangeslices.ai/events/hhs-acquisition-transformation-briefing-hhs-fy27-expiring-contracts/",
-      "source": "OrangeSlices",
-      "is_hhs": true
     },
     {
       "title": "ACT-IAC Winter Membership Meeting",
