@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T20:05:48.283978+00:00",
-  "count": 33,
+  "generated_at": "2026-12-22T17:52:20.008970+00:00",
+  "count": 34,
   "events": [
     {
       "title": "After the Award: Contract Management for GovCon",
@@ -19,6 +19,16 @@
       "time_known": false,
       "location": "",
       "url": "https://orangeslices.ai/events/where-contract-value-leaks-after-the-award-2/",
+      "source": "OrangeSlices",
+      "is_hhs": false
+    },
+    {
+      "title": "GovCIO: Critical Infrastructure Security Summit",
+      "start": "2027-01-08T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/critical-infrastructure-security-summit/",
       "source": "OrangeSlices",
       "is_hhs": false
     },
@@ -63,6 +73,16 @@
       "is_hhs": false
     },
     {
+      "title": "HAF SAF/AAP Bi-Monthly Industry Day Registration",
+      "start": "2027-01-14T00:00:00-05:00",
+      "end": null,
+      "time_known": false,
+      "location": "",
+      "url": "https://orangeslices.ai/events/haf-saf-aap-bi-monthly-industry-day-registration/",
+      "source": "OrangeSlices",
+      "is_hhs": false
+    },
+    {
       "title": "ACT-IAC Winter Membership Meeting",
       "start": "2027-01-19T00:00:00-05:00",
       "end": null,
@@ -87,7 +107,7 @@
       "start": "2027-01-21T00:00:00-05:00",
       "end": null,
       "time_known": false,
-      "location": "Virtual Event",
+      "location": "Fairfax, VA",
       "url": "https://www.actiac.org/act-iac-event/act-iac-service-delivery-experience-coi-january-2027",
       "source": "ACT-IAC",
       "is_hhs": false
@@ -240,16 +260,6 @@
       "location": "Reston, VA",
       "url": "https://www.actiac.org/act-iac-event/geospatial-data-forum-2027",
       "source": "ACT-IAC",
-      "is_hhs": false
-    },
-    {
-      "title": "2027 LEAPS Preview Event",
-      "start": "2027-02-24T00:00:00-05:00",
-      "end": null,
-      "time_known": false,
-      "location": "",
-      "url": "https://orangeslices.ai/events/2027-leaps-preview-event/",
-      "source": "OrangeSlices",
       "is_hhs": false
     },
     {
