@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T17:17:08.834153+00:00",
-  "count": 35,
+  "generated_at": "2026-12-28T21:23:35.485966+00:00",
+  "count": 37,
   "events": [
     {
       "title": "After the Award: Contract Management for GovCon",
@@ -243,6 +243,16 @@
       "is_hhs": true
     },
     {
+      "title": "Analysis and Trends on DHS Expiring FY27 Contracts",
+      "start": "2027-02-04T10:00:00-05:00",
+      "end": "2027-02-04T13:00:00-05:00",
+      "time_known": true,
+      "location": "",
+      "url": "https://www.eventbrite.com/e/analysis-and-trends-on-dhs-expiring-fy27-contracts-tickets-2005283351485?aff=oddtdtcreator&keep_tld=true",
+      "source": "ShelleysEvents",
+      "is_hhs": false
+    },
+    {
       "title": "The AI Front Door: Zoom Virtual Agent for Healthcare",
       "start": "2027-02-10T13:00:00-05:00",
       "end": "2027-02-10T14:00:00-05:00",
@@ -261,6 +271,16 @@
       "url": "https://atarc.org/event/global-quantum-working-group/2027-02-10/",
       "source": "ATARC",
       "is_hhs": false
+    },
+    {
+      "title": "The Power of Connected Data",
+      "start": "2027-02-18T13:00:00-05:00",
+      "end": "2027-02-18T14:00:00-05:00",
+      "time_known": true,
+      "location": "Virtual / Online",
+      "url": "",
+      "source": "GovEvents",
+      "is_hhs": true
     },
     {
       "title": "Geospatial Data Forum 2027",
@@ -327,7 +347,7 @@
       "start": "2027-04-05T00:00:00-04:00",
       "end": null,
       "time_known": false,
-      "location": "Save the Date",
+      "location": "Onsite",
       "url": "",
       "source": "GovEvents",
       "is_hhs": true
