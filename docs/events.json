@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T18:28:31.526959+00:00",
-  "count": 38,
+  "generated_at": "2027-01-01T18:45:21.994047+00:00",
+  "count": 40,
   "events": [
     {
       "title": "After the Award: Contract Management for GovCon",
@@ -379,6 +379,26 @@
       "time_known": true,
       "location": "Army Navy Country Club | 1700 Army Navy Drive Arlington, VA 22202",
       "url": "https://dc.afceachapters.org/events/monthly-luncheon-0427",
+      "source": "AFCEA-DC",
+      "is_hhs": false
+    },
+    {
+      "title": "Global Quantum Working Group",
+      "start": "2027-05-05T15:30:00-04:00",
+      "end": "2027-05-05T16:00:00-04:00",
+      "time_known": true,
+      "location": "To Be Announced",
+      "url": "https://atarc.org/event/global-quantum-working-group/2027-05-05/",
+      "source": "ATARC",
+      "is_hhs": false
+    },
+    {
+      "title": "Monthly Luncheon",
+      "start": "2027-05-20T11:00:00-04:00",
+      "end": "2027-05-20T14:00:00-04:00",
+      "time_known": true,
+      "location": "Army Navy Country Club | 1700 Army Navy Drive Arlington, VA 22202",
+      "url": "https://dc.afceachapters.org/events/monthly-luncheon-0527",
       "source": "AFCEA-DC",
       "is_hhs": false
     }
